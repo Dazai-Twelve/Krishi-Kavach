@@ -36,29 +36,28 @@ or deploy via Vercel, Firebase, or Netlify.
 ```
 ## 📁 Project Structure
 ```bash
-CropDisease prediction/
+KRISHI-KAVACH/
 │
-├── backend/                  # Flask backend + ML APIs
-│   ├── api/                  # API scripts and model code
-│   ├── Dockerfile            # Container setup for deployment
-│   ├── requirements.txt      # Python dependencies
-│   └── vercel.json           # Vercel deployment config
+├── CropDisease prediction/
+│   ├── backend/                     # Flask backend + ML APIs
+│   ├── frontend/                    # Frontend code
+│   └── .gitignore                   # Git ignored files
 │
-├── frontend/                 # React frontend (if applicable)
-│   └── pages/                # Pages for deployment
+├── Mainpage/                        # Static landing page for users
+│   ├── hs/                          # Asset directory
+│   ├── hs-fs/                       # Asset directory
+│   ├── hubfs/                       # Asset directory
+│   ├── logo/                        # Logo images
+│   ├── index.html                   # Homepage HTML
+│   ├── robots.txt                   # SEO configuration
+│   ├── script.js                    # JavaScript logic
+│   └── style.css                    # CSS styling
 │
-├── Mainpage/                 # Static landing page for users
-│   ├── index.html            # Homepage HTML
-│   ├── style.css             # Styling
-│   ├── script.js             # Interactivity logic
-│   ├── logo/                 # Logo images
-│   ├── hs/, hs-fs/, hubfs/   # Asset directories
-│   └── robots.txt            # SEO handling
+├── RainFall Prediction/             # Rainfall prediction module
+│   ├── rainfall/                    # Rainfall model files
+│   └── React/                       # React application
 │
-├── RainFall Prediction/      # Rainfall prediction module
-│   └── React/my-react/       # React frontend for rainfall
-│       └── rainfall/         # Rainfall model logic
-└── .gitignore
+└── README.md                        # Project documentation
 ```
 ## 🚀 Features
 
