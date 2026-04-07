@@ -100,3 +100,4 @@ You're free to use, modify, and distribute.
 - 🌱 **PlantVillage Dataset**  
 - 📚 **TensorFlow & Flask Documentation**  
 - 🚀 **Vercel** for free deployment
+- GCP for BE
