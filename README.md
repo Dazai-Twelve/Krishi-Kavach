@@ -1,103 +1,24 @@
-# 🌾 Krishi Kawach — AI-Powered Crop Disease Detection & Rainfall Forecasting
+# Krishi-Kavach — AI Crop Disease Identification Platform
 
-**Krishi Kawach** is an intelligent, AI-driven web platform designed to empower farmers with real-time agricultural insights. It enables users to detect crop diseases from images using deep learning and forecasts rainfall trends with the help of advanced ML models. The solution combines:
+Full-stack agricultural AI platform for crop disease prediction, combining a Python prediction backend, a Next.js/React frontend, and a static landing site.
 
-- 🧠 **AI-powered image classification** supporting over **40 crop diseases**
-- ⚡ **Rainfall prediction interface** built with interactive **React.js**
-- 🎯 **Clean static landing page** for seamless user navigation
+## Architecture
+- `CropDisease prediction/backend/` — Python prediction API (`api/predict.py`), `Dockerfile`, `requirements.txt`, and `vercel.json`
+- `CropDisease prediction/frontend/` — Next.js/React web client (`pages/index.js`)
+- `Mainpage/` — Static landing page assets
 
-From diagnosis to decision-making — Krishi Kawach is your digital farming assistant in the cloud.
+## Running Locally
 
-🔗 **Live Demo:** [https://krishi-kavach.vercel.app](https://krishi-kavach.vercel.app)  
-🎥 **Demo Video:** [Watch here](https://youtu.be/9bUOMbTX45g)
-
----
-
-## ⚙️ Setup Instructions
-
-### 1. Backend (Flask API)
+### Backend
 ```bash
-cd "CropDisease prediction"/backend
-python -m venv venv
-venv\Scripts\activate     # On Windows
+cd "CropDisease prediction/backend"
 pip install -r requirements.txt
-python app.py
+python api/predict.py
 ```
-### 2. Frontend (Rainfall - React App)
+
+### Frontend
 ```bash
-cd "RainFall Prediction/React/my-react"
+cd "CropDisease prediction/frontend"
 npm install
 npm run dev
 ```
-### 3. Static Mainpage
-```bash
-Just open Mainpage/index.html in your browser,
-or deploy via Vercel, Firebase, or Netlify.
-```
-## 📁 Project Structure
-```bash
-KRISHI-KAVACH/
-│
-├── CropDisease prediction/
-│   ├── backend/                     # Flask backend + ML APIs
-│   ├── frontend/                    # Frontend code
-│   └── .gitignore                   # Git ignored files
-│
-├── Mainpage/                        # Static landing page for users
-│   ├── hs/                          # Asset directory
-│   ├── hs-fs/                       # Asset directory
-│   ├── hubfs/                       # Asset directory
-│   ├── logo/                        # Logo images
-│   ├── index.html                   # Homepage HTML
-│   ├── robots.txt                   # SEO configuration
-│   ├── script.js                    # JavaScript logic
-│   └── style.css                    # CSS styling
-│
-├── RainFall Prediction/             # Rainfall prediction module
-│   ├── rainfall/                    # Rainfall model files
-│   └── React/                       # React application
-│
-└── README.md                        # Project documentation
-```
-## 🚀 Features
-
-- **🌿 Crop Disease Detection**  
-  Upload leaf images and get instant **AI-based disease classification** with treatment suggestions.
-
-- **🌧️ Rainfall Forecasting**  
-  Predict **rainfall trends** using historical weather datasets and ML models.
-
-- **🖥️ Landing Page**  
-  Clean, responsive, **static homepage** with access to key features.
-
-- **🧩 Modular Design**  
-  Separate logic for **backend APIs**, **ML models**, static pages, and rainfall tools.
-
-- **🌐 Live Deployment**  
-  Hosted on **Vercel**, ready for public access and feedback.
-
----
-
-## 👨‍💻 Contributors
-
-- Rudra Verma  
-- Sameer Shukla
-- Aryan Bhardwaj  
-- Himanshu Gupta  
-- Sumit Parashar
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.  
-You're free to use, modify, and distribute.
-
----
-
-## 🙏 Acknowledgements
-
-- 🌱 **PlantVillage Dataset**  
-- 📚 **TensorFlow & Flask Documentation**  
-- 🚀 **Vercel** for free deployment
-- GCP for BE.
