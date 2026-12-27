@@ -54,7 +54,7 @@ async def predict(file: UploadFile = File(...)):
 
 @app.get("/search/")
 async def search(query: str):
-    api_key = os.getenv("AIzaSyArEi1aGVDCju2zfSwgoS-1xxq-ozz7-t8")
+    api_key = os.getenv("GOOGLE_API_KEY")
     search_engine_id = os.getenv("SEARCH_ENGINE_ID")
     url = f"https://www.googleapis.com/customsearch/v1?q={query}&key={api_key}&cx={search_engine_id}"
     response = requests.get(url)
